@@ -2,6 +2,8 @@ Welcome to the consulta01-1bim-veronica-7 wiki!
 [Objetos en Python!!! Trabajo detallado en el siguiente enlace.](https://docs.google.com/document/d/1CPCL8mZlMLCNniAZYE_KbKuRPnr59cqf/edit?usp=sharing&ouid=102156846905232562832&rtpof=true&sd=true)
 
 
+Introducción del trabajo.
+
 Programación Orientada a Objetos
 ¿Qué es la programación orientada a objetos en Python?
 La programación orientada a objetos (POO) es un paradigma de programación en el que podemos pensar en problemas complejos como objetos, cuando hablamos de POO se hace referencia a un conjunto de conceptos y patrones que utilizamos para resolver problemas con objetos.
